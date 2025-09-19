@@ -1,0 +1,12 @@
+﻿# Exclusions for safety
+node_modules/
+.next/
+.data/
+coverage/
+.vercel/
+.vscode/
+.DS_Store
+*.log
+*.tsbuildinfo
+.env*
+.git/
